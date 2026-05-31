@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linktree</title>
+    <link rel="icon" href="images/profile.png" type="image/x-icon" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Parallax Pixel Background Animation -->
+    <section class="animated-background">
+        <div id="stars1"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+    </section>
+    <!-- End of Parallax Pixel Background Animation -->
+
+    <a id="profilePicture" href="#profile">
+        <img src="images/profile.png" alt="Profile Picture">
+    </a>
+
+    <div class="overlay" id="profile">
+        <div class="popup">
+            <div class="popup-photo">
+                <a href="images/profile.png" target="_blank">
+                    <img src="images/profile.png" alt="Profile Picture">
+                </a>
+            </div>
+            <a class="popup-close" onclick="history.back()">&times;</a>
+        </div>
+    </div>
+
+    <div id="userName">
+    </div>
+
+    <div id="links">      
+    </div>
+
+    <div id=" hashtag">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
